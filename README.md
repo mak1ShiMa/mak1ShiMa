@@ -15,4 +15,5 @@ I build AI agents and business workflow automations for small teams. Built for p
 ## Repos
 
 - [python-crash-course](https://github.com/mak1ShiMa/python-crash-course): my exercises and notes while learning Python
-- Coming next: sanitized demo workflows and a handover guide template
+- [n8n-workflow-examples](https://github.com/mak1ShiMa/n8n-workflow-examples): two sanitized n8n workflows, a LinkedIn reply agent with human approval and an ICP-form lead gen pipeline with API rate guards
+- Coming next: a handover guide template
