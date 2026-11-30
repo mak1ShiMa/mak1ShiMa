@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Max
 
-<!--
-**mak1ShiMa/mak1ShiMa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI agents and business workflow automations for small teams. Built for production: retries, deduplication, error alerts, and a handover guide so you can run it without me.
 
-Here are some ideas to get you started:
+**Stack:** n8n, Make, Zapier, Power Automate, Microsoft Copilot Studio, Claude and GPT agents, MCP, HubSpot, Zoho CRM, Monday, ClickUp, REST APIs. Python: learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Certifications:** Microsoft Applied Skills (Build an agent in Copilot Studio), Make Academy (Automation to AI Agents: Advanced, AI Agent Builder badge), n8n Foundations (with N8N102 and N8N103), HubSpot Revenue Operations, Zapier Academy (Build AI systems that work reliably at scale).
+
+## Work with me
+
+- Upwork profile (Top Rated): https://www.upwork.com/freelancers/~012ec39749fe3bdac4
+- Project Catalog on Upwork: CRM & Lead Enrichment Automation and Custom AI Agent listings are on the profile above
+- LinkedIn: https://www.linkedin.com/in/max-wellian/
+
+## Repos
+
+- [python-crash-course](https://github.com/mak1ShiMa/python-crash-course): my exercises and notes while learning Python
+- Coming next: sanitized demo workflows and a handover guide template
