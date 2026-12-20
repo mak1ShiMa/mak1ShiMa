@@ -4,6 +4,8 @@ I build AI agents and business workflow automations for small teams. Built for p
 
 **Stack:** n8n, Make, Zapier, Power Automate, Microsoft Copilot Studio, Claude and GPT agents, MCP, HubSpot, Zoho CRM, Monday, ClickUp, REST APIs. Python: learning.
 
+**AI Agents** Claude agents/MCP, CRM automation and API integrations. Computer-use and Desktop Agents (Windows-Use, Hermes Agent, Windows-MCP, Opensky, Nod, UFO2, OpenClaw, LapuAI, Manus) with OpenRouter models and MCP servers.
+
 **Certifications:** Microsoft Applied Skills (Build an agent in Copilot Studio), Make Academy (Automation to AI Agents: Advanced, AI Agent Builder badge), n8n Foundations (with N8N102 and N8N103), HubSpot Revenue Operations, Zapier Academy (Build AI systems that work reliably at scale).
 
 ## Work with me
